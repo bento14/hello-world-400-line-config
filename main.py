@@ -8,9 +8,10 @@ single fixed line; the program only verifies the competition gate
 before writing it out.
 """
 
+# v2: rollback machinery for a greeting; punchline ("complaint") last.
 LINE = (
-    "I could print 'hello world' in one line, but a 400-line "
-    "config file makes it look billable."
+    "My 400-line config file lets us roll back 'hello world' "
+    "the moment the world files a complaint."
 )
 
 
